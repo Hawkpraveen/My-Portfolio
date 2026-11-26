@@ -50,7 +50,7 @@ function Projects() {
                     rel="noreferrer"
                     aria-label={`View ${project.title} live`}
                   >
-                    <FaEye aria-hidden="true" /> Live project
+                    <FaEye aria-hidden="true" /> {project.hosted ? "Live project" : "View project"}
                   </a>
                   <a
                     href={project.github}
@@ -79,7 +79,7 @@ function Projects() {
                 </div>
                 <div className="project-links">
                   <a href={project.link} target="_blank" rel="noreferrer">
-                    Explore project
+                    {project.hosted ? "Explore project" : "View project"}
                     <FaArrowUpRightFromSquare aria-hidden="true" />
                   </a>
                   <a href={project.github} target="_blank" rel="noreferrer">

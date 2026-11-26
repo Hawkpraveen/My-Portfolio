@@ -2,10 +2,43 @@ import img1 from "../assets/Project Management Tool.png";
 import img2 from "../assets/Blog.png";
 import img3 from "../assets/Todo.png";
 import img4 from "../assets/Git_Profile_Finder.png";
+import researchPilotPreview from "../assets/ResearchPilot-preview.svg";
+import mcpGuardianPreview from "../assets/MCP-Guardian-preview.svg";
+import uploadGuardPreview from "../assets/Upload-Guard-preview.svg";
 
 const ProjectsList = [
   {
     id: 1,
+    title: "ResearchPilot",
+    link: "https://researchpilot-fe.praveen-pk200109.workers.dev",
+    github: "https://github.com/Hawkpraveen?tab=repositories",
+    image: researchPilotPreview,
+    hosted: true,
+    desc: "An AI research workspace that turns a question into a structured, source-backed report. Includes research history, live progress updates, provider settings, and a desktop connector for local models.",
+    tech: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Python", "FastAPI", "LangGraph"],
+  },
+  {
+    id: 2,
+    title: "Custom MCP Guardian",
+    link: "https://github.com/Hawkpraveen/Custom-MCP",
+    github: "https://github.com/Hawkpraveen/Custom-MCP",
+    image: mcpGuardianPreview,
+    hosted: false,
+    desc: "A local MCP security gateway that pauses tool requests for approval before forwarding them to an upstream server. Supports Claude Desktop over stdio and remote MCP connections with a local approval dashboard.",
+    tech: ["Python", "MCP", "HTTP", "stdio", "React", "Security", "Human approval"],
+  },
+  {
+    id: 3,
+    title: "Sensitive Upload Guard",
+    link: "https://github.com/Hawkpraveen/Upload-Guard",
+    github: "https://github.com/Hawkpraveen/Upload-Guard",
+    image: uploadGuardPreview,
+    hosted: false,
+    desc: "A desktop app that checks prompts and file uploads for sensitive markers before they reach ChatGPT or Perplexity. Scanning runs locally and flagged actions require confirmation.",
+    tech: ["Python", "PySide6", "PyQtWebEngine", "Presidio", "OCR", "Privacy"],
+  },
+  {
+    id: 4,
     title: "Project Management Tool",
     link: "https://project-management-tool-mern.netlify.app/",
     github: "https://github.com/Hawkpraveen/Project_Management_Tool_FrontEnd",
@@ -24,7 +57,7 @@ const ProjectsList = [
     ],
   },
   {
-    id: 2,
+    id: 5,
     title: "Blog App",
     link: "https://blog-app-react-redux-tailwind.netlify.app/",
     github: "https://github.com/Hawkpraveen/BLOG_APP_FE",
@@ -43,7 +76,7 @@ const ProjectsList = [
     ],
   },
   {
-    id: 3,
+    id: 6,
     title: "Todo App",
     link: "https://crud-todo-localstroage.netlify.app/",
     github: "https://github.com/Hawkpraveen/CRUD-Project-TODO",
@@ -57,7 +90,7 @@ const ProjectsList = [
     ],
   },
   {
-    id: 4,
+    id: 7,
     title: "GitHub Profile Finder",
     link: "https://gitrhub-profile-finder.netlify.app/",
     github:
